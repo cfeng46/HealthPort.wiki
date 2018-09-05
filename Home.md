@@ -6,6 +6,7 @@ Our Commit/Review Process:
 - Create your branch
 - Write code on your branch
 - Push finished code to your branch
+- Create a pull request with your code, describing what you did
 - Comment @ someone in issue to review your code
 - Only after a LGTM (looks good to me) can code be pushed to master
 
