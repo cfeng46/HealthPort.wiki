@@ -1,3 +1,4 @@
+![bitmoji](https://render.bitstrips.com/v2/cpanel/9900e206-8e57-4079-846e-23178d0164c3-cdbe2b7c-88da-48cd-8e59-bc0e45fdb391-v1.png?transparent=1&palette=1&width=246)
 Welcome to the HealthPort wiki!
 
 Our Commit/Review Process:
